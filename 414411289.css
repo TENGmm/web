@@ -1,0 +1,22 @@
+ <style>
+            table  {font-size:3em;
+                    border-spacing: 5px;
+                    background-color:pink;
+  border: 1px solid;}
+            td     {border-width:5px;}
+</style> 
+<table> 
+      <tr>
+        <td style="border-style:none">none</td>
+        <td style="border-style:dotted">dotted</td>
+        <td style="border-style:dashed">dashed</td>
+      <tr>
+        <td style="border-style:solid">solid</td>
+        <td style="border-style:double">double</td>
+        <td style="border-style:groove">groove</td>
+      <tr>
+       <td style="border-style:ridge">ridge</td>
+       <td style="border-style:inset">inset</td>
+       <td style="border-style:outset">outset</td>
+</table>
+
